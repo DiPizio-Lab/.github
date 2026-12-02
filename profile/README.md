@@ -28,7 +28,6 @@ Code and data from our publications are released in the repositories of this org
 
 - **Email:** a.dipizio.leibniz-lsb@tum.de
 - **Website:** [Leibniz-LSB@TUM profile](https://www.leibniz-lsb.de/en/institute/staff/dipizio) · [TUM professorship](https://www.professoren.tum.de/en/di-pizio-antonella) · [Research portal (FIS)](https://fis.leibniz-lsb.tum.de/en/organisations/molecular-modeling/)
-- **Address:** Leibniz-LSB@TUM, Lise-Meitner-Str. 34, 85354 Freising, Germany
 - **X/Twitter:** [@LeibnizLSB](https://twitter.com/LeibnizLSB) (institute)
 - **LinkedIn:** [Leibniz-LSB@TUM](https://www.linkedin.com/company/leibniz-institut-fur-lebensmittel-systembiologie-an-der-technischen-universitat-munchen/) (institute)
 
